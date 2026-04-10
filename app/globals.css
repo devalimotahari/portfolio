@@ -1,0 +1,93 @@
+@import url('https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=DM+Mono:ital,wght@0,300;0,400;0,500;1,300&family=Inter:wght@300;400;500&display=swap');
+@import "tailwindcss";
+
+:root {
+  --bg: #080B0F;
+  --bg-2: #0D1117;
+  --bg-card: #0F1520;
+  --bg-card-hover: #141c2e;
+  --cyan: #00D4FF;
+  --cyan-dim: rgba(0,212,255,0.12);
+  --amber: #FFB347;
+  --amber-dim: rgba(255,179,71,0.15);
+  --white: #EEF2FF;
+  --muted: #5A6A7E;
+  --border: #1E2D40;
+  --border-bright: #2A3F58;
+}
+
+html {
+  scroll-behavior: smooth;
+  scrollbar-width: thin;
+  scrollbar-color: rgba(0,212,255,0.3) transparent;
+}
+
+body {
+  background: var(--bg);
+  color: var(--white);
+  font-family: 'Inter', sans-serif;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+::selection { background: rgba(0,212,255,0.2); color: #00D4FF; }
+
+::-webkit-scrollbar { width: 4px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: rgba(0,212,255,0.3); border-radius: 4px; }
+
+.font-syne { font-family: 'Syne', sans-serif !important; }
+.font-mono-dm { font-family: 'DM Mono', monospace !important; }
+
+.gradient-text {
+  background: linear-gradient(135deg, #00D4FF 0%, #7B9EFF 50%, #FFB347 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.glow-cyan { text-shadow: 0 0 40px rgba(0,212,255,0.6); }
+
+.grid-bg {
+  background-image:
+    linear-gradient(rgba(30,45,64,0.4) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(30,45,64,0.4) 1px, transparent 1px);
+  background-size: 64px 64px;
+}
+
+.card-base {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  transition: border-color 0.3s ease, background 0.3s ease;
+}
+.card-base:hover {
+  border-color: var(--border-bright);
+  background: var(--bg-card-hover);
+}
+
+.tag-pill {
+  font-family: 'DM Mono', monospace;
+  font-size: 0.68rem;
+  padding: 3px 10px;
+  border-radius: 100px;
+  border: 1px solid rgba(0,212,255,0.25);
+  color: #00D4FF;
+  background: rgba(0,212,255,0.08);
+  letter-spacing: 0.04em;
+  white-space: nowrap;
+}
+
+.tag-amber {
+  font-family: 'DM Mono', monospace;
+  font-size: 0.68rem;
+  padding: 3px 10px;
+  border-radius: 100px;
+  border: 1px solid rgba(255,179,71,0.25);
+  color: #FFB347;
+  background: rgba(255,179,71,0.08);
+  letter-spacing: 0.04em;
+  white-space: nowrap;
+}
+
+.section-pad { padding: 7rem 0; }
